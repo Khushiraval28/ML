@@ -1,0 +1,120 @@
+Title,Release_Year,Studio,Genre,MPAA_Rating,Runtime_Minutes,Budget_Million,BoxOffice_Million,IMDB_Rating,RottenTomatoes_Score,Is_Animated,Is_Sequel,Is_Musical,Awards_Won
+Snow White and the Seven Dwarfs,1937,Walt Disney Animation,Fantasy,G,101,63.7,117.5,8.3,78.0,True,False,True,4
+Pinocchio,1940,Walt Disney Animation,Fantasy,G,97,58.0,149.0,7.4,92.0,True,False,True,3
+Fantasia,1940,Walt Disney Animation,Musical,G,90,53.3,126.6,7.6,76.0,True,False,True,1
+Dumbo,1941,Walt Disney Animation,Drama,G,92,47.9,95.4,8.3,84.0,True,False,True,2
+Bambi,1942,Walt Disney Animation,Drama,G,94,51.8,89.2,7.1,69.0,True,False,False,0
+Cinderella,1950,Walt Disney Animation,Fantasy,G,108,41.9,89.7,5.2,51.0,True,False,True,0
+Alice in Wonderland,1951,Walt Disney Animation,Fantasy,G,101,72.9,65.3,5.4,58.0,True,False,False,2
+Peter Pan,1953,Walt Disney Animation,Adventure,G,94,55.3,52.9,6.3,,True,False,False,2
+Lady and the Tramp,1955,Walt Disney Animation,Romance,G,104,55.6,51.1,5.5,54.0,True,False,True,3
+Sleeping Beauty,1959,Walt Disney Animation,Fantasy,G,102,42.4,45.8,6.5,81.0,True,False,True,3
+One Hundred and One Dalmatians,1961,Walt Disney Animation,Comedy,G,110,100.3,179.7,5.3,54.0,True,False,False,1
+The Sword in the Stone,1963,Walt Disney Animation,Fantasy,G,87,43.5,82.8,5.4,50.0,True,False,False,0
+The Jungle Book,1967,Walt Disney Animation,Adventure,G,95,149.3,293.0,6.1,58.0,True,False,True,2
+The Aristocats,1970,Walt Disney Animation,Comedy,G,101,30.1,67.5,6.3,80.0,True,False,True,1
+Robin Hood,1973,Walt Disney Animation,Adventure,G,104,42.0,81.5,5.8,59.0,True,False,False,1
+The Rescuers,1977,Walt Disney Animation,Adventure,G,98,48.9,208.0,5.3,55.0,True,False,False,2
+The Fox and the Hound,1981,Walt Disney Animation,Drama,G,120,78.7,118.8,6.6,68.0,True,False,False,2
+The Black Cauldron,1985,Walt Disney Animation,Fantasy,G,116,49.1,73.9,6.0,71.0,True,False,False,0
+The Great Mouse Detective,1986,Walt Disney Animation,Adventure,G,84,65.9,86.3,5.1,52.0,True,False,False,1
+Oliver & Company,1988,Walt Disney Animation,Comedy,G,97,53.1,201.1,7.8,87.0,True,False,True,0
+The Little Mermaid,1989,Walt Disney Animation,Musical,G,82,58.8,169.5,9.3,90.0,True,False,True,3
+The Rescuers Down Under,1990,Walt Disney Animation,Adventure,PG,78,60.4,192.2,6.1,62.0,True,True,False,2
+Beauty and the Beast,1991,Walt Disney Animation,Musical,G,109,40.4,73.7,7.2,77.0,True,False,True,1
+Aladdin,1992,Walt Disney Animation,Musical,G,101,44.1,97.1,7.3,81.0,True,False,True,2
+The Lion King,1994,Walt Disney Animation,Drama,G,103,58.2,119.8,8.4,100.0,True,False,True,0
+Pocahontas,1995,Walt Disney Animation,Musical,G,103,64.8,173.1,8.3,95.0,True,False,True,4
+Toy Story,1995,Pixar,Comedy,PG,81,77.0,160.9,6.5,,True,False,False,1
+The Hunchback of Notre Dame,1996,Walt Disney Animation,Musical,PG-13,105,136.5,499.7,9.3,,True,False,True,2
+Hercules,1997,Walt Disney Animation,Musical,PG-13,108,121.0,445.8,7.7,71.0,True,False,True,5
+A Bug's Life,1998,Pixar,Comedy,PG,103,42.2,130.1,7.6,85.0,True,False,False,2
+Mulan,1998,Walt Disney Animation,Musical,PG,112,29.0,60.9,8.0,88.0,True,False,True,1
+Tarzan,1999,Walt Disney Animation,Adventure,PG,91,63.1,176.9,8.8,96.0,True,False,True,4
+Toy Story 2,1999,Pixar,Comedy,PG,115,186.3,218.4,5.0,49.0,True,True,False,0
+Fantasia 2000,1999,Walt Disney Animation,Musical,PG-13,94,120.9,129.1,7.8,73.0,True,True,True,2
+Dinosaur,2000,Walt Disney Animation,Adventure,G,95,67.2,90.2,6.1,56.0,True,False,False,0
+The Emperor's New Groove,2000,Walt Disney Animation,Comedy,PG-13,96,34.5,59.7,5.3,58.0,True,False,False,0
+Atlantis: The Lost Empire,2001,Walt Disney Animation,Adventure,PG,92,51.7,153.3,6.8,66.0,True,False,False,3
+"Monsters, Inc.",2001,Pixar,Comedy,PG-13,93,48.9,142.0,7.3,73.0,True,False,False,2
+Lilo & Stitch,2002,Walt Disney Animation,Comedy,PG,104,117.2,222.2,5.1,54.0,True,False,False,0
+Treasure Planet,2002,Walt Disney Animation,Adventure,PG,103,81.9,243.4,7.8,79.0,True,False,False,1
+Finding Nemo,2003,Pixar,Adventure,PG-13,96,97.1,343.7,8.4,84.0,True,False,False,3
+Pirates of the Caribbean: The Curse of the Black Pearl,2003,Disney Live Action,Action,PG,112,151.7,426.4,6.6,80.0,False,False,False,0
+Brother Bear,2003,Walt Disney Animation,Adventure,PG-13,111,140.0,280.4,7.3,67.0,True,False,False,2
+Home on the Range,2004,Walt Disney Animation,Comedy,PG,93,57.4,225.4,4.1,45.0,True,False,True,0
+The Incredibles,2004,Pixar,Action,PG-13,119,90.2,153.4,7.4,87.0,True,False,False,1
+Pirates of the Caribbean: Dead Man's Chest,2006,Disney Live Action,Action,PG,110,85.6,300.3,7.2,65.0,False,True,False,1
+Cars,2006,Pixar,Comedy,G,97,163.4,212.0,6.3,71.0,True,False,False,1
+Meet the Robinsons,2007,Walt Disney Animation,Adventure,PG,96,156.0,905.6,7.4,86.0,True,False,False,2
+Pirates of the Caribbean: At World's End,2007,Disney Live Action,Action,PG,120,168.1,386.3,7.1,72.0,False,True,False,1
+Ratatouille,2007,Pixar,Comedy,PG-13,96,148.6,735.7,7.6,82.0,True,False,False,2
+WALL-E,2008,Pixar,Adventure,PG,102,200.6,917.8,6.3,70.0,True,False,False,0
+Bolt,2008,Walt Disney Animation,Adventure,PG,106,72.6,248.6,6.4,59.0,True,False,False,3
+Up,2009,Pixar,Adventure,G,90,40.9,58.1,6.1,68.0,True,False,False,0
+The Princess and the Frog,2009,Walt Disney Animation,Musical,PG,93,200.6,308.9,7.6,82.0,True,False,True,3
+Toy Story 3,2010,Pixar,Comedy,PG-13,106,43.6,74.2,6.9,78.0,True,True,False,1
+Tangled,2010,Walt Disney Animation,Musical,PG,97,113.5,152.2,5.2,51.0,True,False,True,0
+Pirates of the Caribbean: On Stranger Tides,2011,Disney Live Action,Action,PG,111,116.5,203.1,7.8,96.0,False,True,False,4
+Cars 2,2011,Pixar,Comedy,PG-13,104,128.8,293.0,5.6,65.0,True,True,False,1
+The Muppets,2011,Disney Live Action,Comedy,PG,116,237.5,448.2,7.1,73.0,False,False,True,0
+Brave,2012,Pixar,Adventure,G,97,26.1,29.9,6.0,59.0,True,False,False,1
+Wreck-It Ralph,2012,Walt Disney Animation,Comedy,PG,108,66.4,146.2,7.7,69.0,True,False,False,2
+The Avengers,2012,Marvel Studios,Action,PG-13,110,203.2,171.3,6.4,68.0,False,False,False,0
+Iron Man 3,2013,Marvel Studios,Action,PG-13,123,138.0,263.5,6.5,64.0,False,True,False,1
+Frozen,2013,Walt Disney Animation,Musical,PG,106,179.7,281.5,5.4,61.0,True,False,True,1
+Guardians of the Galaxy,2014,Marvel Studios,Action,PG-13,127,433.8,2115.9,7.6,84.0,False,False,False,0
+Big Hero 6,2014,Walt Disney Animation,Action,PG,120,126.2,151.4,6.6,81.0,True,False,False,0
+Maleficent,2014,Disney Live Action,Fantasy,G,121,193.3,226.4,7.6,79.0,False,False,False,4
+Captain America: Civil War,2016,Marvel Studios,Action,PG-13,133,165.4,207.8,7.0,86.0,False,True,False,2
+Zootopia,2016,Walt Disney Animation,Comedy,PG,102,166.5,320.8,7.4,,True,False,False,1
+The Jungle Book,2016,Disney Live Action,Adventure,PG,139,175.1,176.7,7.3,83.0,False,False,False,3
+Finding Dory,2016,Pixar,Adventure,G,95,164.7,375.8,4.3,48.0,True,True,False,0
+Doctor Strange,2016,Marvel Studios,Fantasy,PG,123,239.8,1408.0,8.6,98.0,False,False,False,4
+Moana,2016,Walt Disney Animation,Musical,PG-13,107,123.2,244.7,7.0,70.0,True,False,True,2
+Beauty and the Beast,2017,Disney Live Action,Musical,G,130,96.7,189.1,6.7,71.0,False,False,True,1
+Guardians of the Galaxy Vol. 2,2017,Marvel Studios,Action,PG-13,108,251.7,688.2,6.6,71.0,False,True,False,0
+Thor: Ragnarok,2017,Marvel Studios,Action,PG-13,134,98.3,144.3,6.2,,False,True,False,1
+Star Wars: The Last Jedi,2017,Lucasfilm,Adventure,PG,106,271.8,2691.3,8.2,99.0,False,True,False,2
+Coco,2017,Pixar,Musical,PG-13,96,246.0,1103.6,9.3,100.0,True,False,True,4
+Black Panther,2018,Marvel Studios,Action,PG-13,129,172.5,612.6,6.9,73.0,False,False,False,0
+Avengers: Infinity War,2018,Marvel Studios,Action,PG-13,126,207.4,606.5,7.7,85.0,False,True,False,1
+Incredibles 2,2018,Pixar,Action,PG-13,99,163.6,291.8,6.5,62.0,True,True,False,2
+Solo: A Star Wars Story,2018,Lucasfilm,Adventure,PG,120,109.1,171.2,5.8,71.0,False,False,False,1
+Ralph Breaks the Internet,2018,Walt Disney Animation,Comedy,PG,108,124.0,214.6,7.5,68.0,True,True,False,5
+Mary Poppins Returns,2018,Disney Live Action,Musical,PG-13,123,242.1,913.9,9.1,,False,True,True,2
+Captain Marvel,2019,Marvel Studios,Action,PG-13,107,167.2,467.4,7.1,,False,False,False,2
+Dumbo,2019,Disney Live Action,Fantasy,PG-13,129,128.0,338.4,7.6,89.0,False,False,False,2
+Avengers: Endgame,2019,Marvel Studios,Action,PG-13,133,290.3,423.9,6.1,74.0,False,True,False,1
+Aladdin,2019,Disney Live Action,Musical,PG-13,110,239.2,400.2,6.8,73.0,False,False,True,2
+Toy Story 4,2019,Pixar,Comedy,PG,117,257.7,668.9,7.7,88.0,True,True,False,0
+The Lion King,2019,Disney Live Action,Drama,PG,119,136.2,237.8,9.3,87.0,False,False,True,4
+Frozen II,2019,Walt Disney Animation,Musical,PG,81,154.2,374.3,6.9,77.0,True,True,True,5
+Star Wars: The Rise of Skywalker,2019,Lucasfilm,Adventure,PG-13,129,407.9,1488.8,7.9,81.0,False,True,False,3
+Onward,2020,Pixar,Adventure,G,113,286.4,794.7,5.5,63.0,True,False,False,0
+Mulan,2020,Disney Live Action,Action,PG-13,120,176.5,263.4,6.1,76.0,False,False,False,2
+Soul,2020,Pixar,Drama,PG,120,175.1,509.8,6.9,71.0,True,False,False,1
+Raya and the Last Dragon,2021,Walt Disney Animation,Adventure,PG,103,134.0,548.0,8.0,83.0,True,False,False,4
+Black Widow,2021,Marvel Studios,Action,PG-13,143,176.5,243.8,4.7,48.0,False,False,False,0
+Luca,2021,Pixar,Comedy,PG,104,151.1,302.4,6.9,71.0,True,False,False,1
+Shang-Chi and the Legend of the Ten Rings,2021,Marvel Studios,Action,PG-13,140,189.6,618.9,6.3,76.0,False,False,False,0
+Eternals,2021,Marvel Studios,Action,PG-13,116,310.7,273.0,5.5,56.0,False,False,False,0
+Encanto,2021,Walt Disney Animation,Musical,G,97,80.3,259.8,9.3,92.0,True,False,True,2
+Spider-Man: No Way Home,2021,Marvel Studios,Action,PG-13,128,382.0,1244.3,7.9,98.0,False,True,False,3
+Doctor Strange in the Multiverse of Madness,2022,Marvel Studios,Fantasy,PG,140,226.2,374.3,6.1,65.0,False,True,False,1
+Lightyear,2022,Pixar,Adventure,PG,118,216.3,176.6,5.0,57.0,True,False,False,0
+Thor: Love and Thunder,2022,Marvel Studios,Action,PG-13,131,273.2,929.9,8.7,99.0,False,True,False,4
+Pinocchio,2022,Disney Live Action,Fantasy,PG-13,141,264.1,564.7,7.7,72.0,False,False,True,3
+Black Panther: Wakanda Forever,2022,Marvel Studios,Action,PG-13,116,228.0,609.9,6.9,72.0,False,True,False,3
+Avatar: The Way of Water,2022,Disney Live Action,Adventure,PG,92,158.4,380.5,4.5,47.0,False,True,False,0
+Ant-Man and the Wasp: Quantumania,2023,Marvel Studios,Action,PG-13,119,170.3,441.0,6.0,64.0,False,True,False,0
+Guardians of the Galaxy Vol. 3,2023,Marvel Studios,Action,PG-13,102,179.6,304.6,4.8,,False,True,False,0
+The Little Mermaid,2023,Disney Live Action,Musical,PG,154,236.2,990.5,7.8,81.0,False,False,True,0
+Elemental,2023,Pixar,Romance,PG-13,98,183.2,289.8,8.9,100.0,True,False,False,1
+Indiana Jones and the Dial of Destiny,2023,Lucasfilm,Adventure,PG,117,329.4,790.5,5.9,76.0,False,True,False,0
+The Marvels,2023,Marvel Studios,Action,PG-13,131,343.4,2088.1,8.5,98.0,False,True,False,6
+Wish,2023,Walt Disney Animation,Musical,PG-13,104,124.2,240.3,5.3,63.0,True,False,True,0
+Inside Out 2,2024,Pixar,Comedy,PG,83,165.9,515.0,8.7,86.0,True,True,False,1
+Deadpool & Wolverine,2024,Marvel Studios,Action,PG-13,148,373.1,1501.2,7.8,89.0,False,True,False,0
+Moana 2,2024,Walt Disney Animation,Musical,PG-13,104,254.7,683.9,8.0,93.0,True,True,True,2
+Mufasa: The Lion King,2024,Disney Live Action,Drama,PG,120,310.9,290.7,6.1,75.0,False,True,True,1
